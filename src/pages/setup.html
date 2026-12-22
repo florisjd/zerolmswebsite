@@ -1,0 +1,120 @@
+  <hero name="setup" side="right" alt="A smiling clay-animated IT administrator gives a thumbs-up beside a laptop with a big add button, with floating icons for an app parcel, a ticked checklist, a stopwatch and two people under a shield.">
+        <p class="eyebrow">Setup guide</p>
+        <h1 class="display-xl">Up and running in about 15 minutes.</h1>
+        <p class="lead">Upload the app, add it to a SharePoint site and run setup once. ZeroLMS creates everything else for you. No PowerShell, no Azure and no extra permissions.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#steps">Start step 1</a>
+          <a class="btn btn-secondary" href="#support">Get help</a>
+        </div>
+  </hero>
+
+  <section class="section" id="requirements" aria-labelledby="req-title">
+    <div class="container split items-start">
+      <div>
+        <p class="eyebrow">Before you start</p>
+        <h2 id="req-title" class="display-md">What you need.</h2>
+      </div>
+      <ul class="check-list">
+        <li><strong>SharePoint Online</strong> in Microsoft 365. Any business or enterprise plan that includes SharePoint works</li>
+        <li><strong>An App Catalog admin:</strong> a SharePoint or Global Administrator to upload the app once</li>
+        <li><strong>A site owner</strong> for the SharePoint site that will hold ZeroLMS, to run setup</li>
+        <li><strong>The ZeroLMS app package</strong> (<code>zerolms.sppkg</code>), which we send with your trial</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section pt-0" id="steps" aria-labelledby="steps-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Install</p>
+        <h2 id="steps-title" class="display-md">Seven steps, in order.</h2>
+      </div>
+      <ol class="zl-guide">
+        <li id="step-1"><h3 class="title-md">Upload the app</h3><p>In the SharePoint admin centre, open <strong>More features &gt; Apps &gt; App Catalog</strong>, then <strong>Apps for SharePoint</strong>. Upload <code>zerolms.sppkg</code> and select <strong>Enable app</strong>.</p></li>
+        <li id="step-2"><h3 class="title-md">Create a site for training</h3><p>Create a SharePoint communication site, for example <em>Training</em>. Give staff at least <strong>Read</strong> access by adding them to the site&rsquo;s Visitors group.</p></li>
+        <li id="step-3"><h3 class="title-md">Add ZeroLMS to the site</h3><p>On the new site, open <strong>Site contents &gt; New &gt; App</strong> and add <strong>ZeroLMS</strong>.</p></li>
+        <li id="step-4"><h3 class="title-md">Create three pages</h3><p>Create a <strong>My Learning</strong> page with the ZeroLMS Learner Hub web part, and an <strong>Admin Studio</strong> page with the ZeroLMS Admin Studio web part. On the site&rsquo;s home page, add the ZeroLMS Home Page web part in a <strong>Full-width section</strong>, then point its buttons at the two new pages in the web part settings.</p></li>
+        <li id="step-5"><h3 class="title-md">Run setup once</h3><p>As a site owner, open Admin Studio and select <strong>Initialize ZeroLMS</strong>. Tick the box if you want the three sample courses. Setup creates the lists, the ZeroLMS Admins group and the access rules, and takes about a minute.</p></li>
+        <li id="step-6"><h3 class="title-md">Add a backup admin</h3><p>In Admin Studio, open <strong>Setup and Teams</strong> and select <strong>Add or remove admins</strong>. Keep at least two people in ZeroLMS Admins so training isn&rsquo;t blocked when someone is away.</p></li>
+        <li id="step-7"><h3 class="title-md">Add My Learning to Teams (optional)</h3><p>In <strong>Setup and Teams</strong>, download the Teams app package, then upload it in the Teams admin centre under <strong>Teams apps &gt; Manage apps</strong>. Staff then find My Learning in Teams.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section pt-0" id="permissions" aria-labelledby="perm-title">
+    <div class="container split items-start">
+      <div>
+        <p class="eyebrow">Permissions</p>
+        <h2 id="perm-title" class="display-md">What ZeroLMS changes in your SharePoint.</h2>
+        <p class="lead">ZeroLMS asks for no Microsoft Graph or other API permissions. It only changes the site you install it on.</p>
+      </div>
+      <ul class="check-list">
+        <li>Creates nine lists and libraries whose names start with <code>LMS_</code></li>
+        <li>Creates a <strong>ZeroLMS Admins</strong> group and a <strong>Contribute without Delete</strong> permission level</li>
+        <li>Stops its lists inheriting the site&rsquo;s permissions: staff can read courses and see only their own records, and admins have full control</li>
+        <li>Gives each person a private folder for their certificates</li>
+        <li>Turns on version history for training records</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section pt-0" id="reminders" aria-labelledby="rem-title">
+    <div class="container split items-start">
+      <div>
+        <p class="eyebrow">Optional</p>
+        <h2 id="rem-title" class="display-md">Daily reminder emails.</h2>
+        <p class="lead">The Reminders card in Admin Studio works with no setup. For daily emails that need nobody to click, add the ZeroLMS reminder flow in Power Automate.</p>
+      </div>
+      <ul class="check-list">
+        <li>Uses only standard connectors (SharePoint and Office 365 Outlook), which most Microsoft 365 business plans include</li>
+        <li>Emails each person once two weeks before the due date, once a week before, and once when overdue</li>
+        <li>Sends from a shared mailbox such as training@ if you choose</li>
+        <li>Admin Studio shows when it last ran and warns you if it stops</li>
+        <li>Add a second admin as co-owner, because a flow stops if its owner&rsquo;s account is removed</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section pt-0" id="troubleshooting" aria-labelledby="ts-title">
+    <div class="container split-5-7 items-start">
+      <div>
+        <p class="eyebrow">Troubleshooting</p>
+        <h2 id="ts-title" class="display-md">Common messages and what to do.</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>&ldquo;This site needs an update for the new version&rdquo;</summary>
+          <p>A newer version added columns or access rules. A site owner opens <strong>Setup and Teams</strong> and selects <strong>Re-verify schema and indexes</strong>. Your records are kept.</p>
+        </details>
+        <details>
+          <summary>&ldquo;A solution with the same product ID already exists&rdquo;</summary>
+          <p>Upload the new package with exactly the same file name as the one already in your App Catalog, and choose <strong>Replace</strong>.</p>
+        </details>
+        <details>
+          <summary>A staff member can&rsquo;t see a course they were assigned</summary>
+          <p>If their email address changed, use <strong>Enrol staff &gt; Link an old email</strong> to move their records to their current account. If not, ask a site owner to select Re-verify, which hands each record to its learner.</p>
+        </details>
+        <details>
+          <summary>&ldquo;Your certificate can be created once a ZeroLMS admin opens Admin Studio&rdquo;</summary>
+          <p>The person&rsquo;s completion is saved. Their private certificates folder is created the next time an admin opens Admin Studio, after which they can select <strong>Create certificate</strong>.</p>
+        </details>
+        <details>
+          <summary>&ldquo;You don&rsquo;t have access to Admin Studio&rdquo;</summary>
+          <p>Only members of ZeroLMS Admins and site owners can open it. A site owner can add you in <strong>Setup and Teams &gt; Add or remove admins</strong>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="support" aria-labelledby="support-title">
+    <div class="cta-band reveal">
+      <div>
+        <h2 id="support-title" class="display-md">Need a hand?</h2>
+        <p>Email <a class="text-link" href="mailto:floris@zerolms.com.au">floris@zerolms.com.au</a>. We reply within one business day, Perth time. We can also join a Teams call and set it up with you.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/contact?intent=setup">Ask for setup help</a>
+        </div>
+      </div>
+      <img src="/assets/zerolms-mark.png" alt="" width="220" height="220" loading="lazy" class="zl-cta-mark">
+    </div>
+  </section>

@@ -1,0 +1,44 @@
+{
+ "index": {
+  "title": "Compliance Training Inside Microsoft 365 | ZeroLMS",
+  "description": "Assign, track and certify staff training inside SharePoint and Teams. One flat price of AU$20 + GST a month for your whole organisation, unlimited staff.",
+  "hero": "home"
+ },
+ "features": {
+  "title": "Features: Courses, Quizzes and Certificates | ZeroLMS",
+  "description": "Video courses with captions, quizzes, PDF certificates, reminders and renewals, all stored in your own SharePoint. See everything ZeroLMS does.",
+  "hero": "features"
+ },
+ "pricing": {
+  "title": "Pricing: AU$20 + GST a Month, Unlimited Staff | ZeroLMS",
+  "description": "One flat monthly price for your whole Microsoft 365 organisation. Unlimited staff and courses, no per-seat fees, and a free trial to start.",
+  "hero": "pricing"
+ },
+ "setup": {
+  "title": "Setup Guide and Support | ZeroLMS",
+  "description": "Install ZeroLMS in your SharePoint in about 15 minutes: upload the app, run setup once, add your admins and add My Learning to Microsoft Teams.",
+  "hero": "setup",
+  "scripts": []
+ },
+ "contact": {
+  "title": "Book a Demo or Start a Free Trial | ZeroLMS",
+  "description": "See ZeroLMS running in SharePoint and Teams in a short demo, or ask for a free trial. We reply within one business day.",
+  "hero": "contact",
+  "scripts": [
+   "contact.js"
+  ]
+ },
+ "privacy": {
+  "title": "Privacy Policy | ZeroLMS",
+  "description": "How ZeroLMS handles personal information. Your training records stay in your own SharePoint; we only hold what you send us to arrange demos and billing."
+ },
+ "terms": {
+  "title": "Terms of Service | ZeroLMS",
+  "description": "The agreement between your organisation and ZeroLMS for using the ZeroLMS app in your Microsoft 365, including trials, billing, your data and support."
+ },
+ "404": {
+  "title": "Page Not Found | ZeroLMS",
+  "description": "This page could not be found.",
+  "robots": "noindex"
+ }
+}

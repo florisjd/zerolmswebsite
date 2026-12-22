@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zerolms.com.au/sitemap.xml

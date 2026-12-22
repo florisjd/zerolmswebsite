@@ -1,0 +1,49 @@
+/* ZeroLMS additions on top of the shared Send and Sign base styles */
+
+/* How it works: numbered steps */
+.zl-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-lg); counter-reset: zl; }
+.zl-steps li { background: var(--surface-card); border-radius: var(--r-lg); padding: var(--s-lg); display: flex; flex-direction: column; gap: var(--s-sm); }
+.zl-step-num { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--sage); color: var(--ink); font-family: var(--font-display); font-weight: 600; font-size: 18px; }
+.zl-steps li:nth-child(2) .zl-step-num { background: var(--terracotta); }
+.zl-steps li:nth-child(3) .zl-step-num { background: var(--ochre); }
+.zl-steps li:nth-child(4) .zl-step-num { background: var(--teal); color: var(--on-dark); }
+@media (max-width: 1000px) { .zl-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .zl-steps { grid-template-columns: minmax(0, 1fr); } }
+
+/* Price band on the home page */
+.zl-price-band { background: var(--surface-dark); color: var(--on-dark); border-radius: var(--r-xl, 24px); padding: clamp(28px, 5vw, 56px); display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--s-xl); align-items: center; }
+.zl-price-band h2, .zl-price-band .display-md { color: var(--on-dark); }
+.zl-price-band p { color: var(--on-dark-soft); }
+.zl-price-tag { background: var(--surface-dark-elevated); border-radius: var(--r-lg); padding: var(--s-xl); text-align: center; display: grid; gap: var(--s-sm); justify-items: center; }
+.zl-price-tag strong { font-family: var(--font-display); font-weight: 500; font-size: clamp(44px, 6vw, 64px); line-height: 1; color: var(--terracotta); }
+.zl-price-tag span { color: var(--on-dark-soft); font-size: 15px; }
+@media (max-width: 860px) { .zl-price-band { grid-template-columns: minmax(0, 1fr); } }
+
+/* Logo mark in CTA bands */
+.zl-cta-mark { width: min(160px, 36vw); height: auto; justify-self: center; }
+
+/* Pricing page: one plan plus notes */
+.zl-plan-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-xxl, 48px); align-items: start; }
+.zl-plan { max-width: 520px; }
+.zl-plan .price { font-size: 56px; }
+.zl-price-cycle { font-family: var(--font-body, inherit); font-size: 16px; font-weight: 400; letter-spacing: 0; color: rgba(255,255,255,0.85); }
+.zl-plan .btn-row { margin-top: auto; }
+.zl-plan .btn { margin-top: 0; }
+.pricing-tier.featured .btn-secondary { background: transparent; color: var(--on-dark); border-color: rgba(255,255,255,0.6); }
+.pricing-tier.featured .btn-secondary:hover { background: rgba(255,255,255,0.12); }
+.zl-plan-notes .check-list { margin-top: var(--s-md); }
+.mt-lg { margin-top: var(--s-lg); }
+@media (max-width: 900px) { .zl-plan-wrap { grid-template-columns: minmax(0, 1fr); } .zl-plan { max-width: none; } }
+
+/* Setup guide: numbered install steps */
+.zl-guide { counter-reset: zg; list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-md); max-width: 860px; }
+.zl-guide li { counter-increment: zg; position: relative; background: var(--surface-card); border-radius: var(--r-lg); padding: var(--s-lg) var(--s-lg) var(--s-lg) 84px; scroll-margin-top: 96px; }
+.zl-guide li::before { content: counter(zg); position: absolute; left: var(--s-lg); top: var(--s-lg); width: 40px; height: 40px; border-radius: 50%; background: var(--teal); color: var(--on-dark); display: grid; place-items: center; font-weight: 600; }
+.zl-guide p { margin-top: var(--s-xs); color: var(--body); }
+.zl-guide code, .check-list code, .faq code { font-size: 0.92em; background: var(--surface-strong); padding: 1px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .zl-guide li { padding-left: var(--s-lg); padding-top: 72px; } }
+
+/* Contact page */
+.zl-contact-art { max-width: 300px; height: auto; border-radius: var(--r-lg); }
+.zl-optional { font-weight: 400; }
+.zl-plan .badge-pill { align-self: flex-start; }
