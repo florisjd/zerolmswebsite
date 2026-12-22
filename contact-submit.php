@@ -99,7 +99,7 @@ if ($email === false) {
 }
 
 $intentLabels = [
-    'demo' => 'A demo', 'trial' => 'A free 14-day trial',
+    'demo' => 'A demo', 'trial' => 'A free 60-day trial',
     'setup' => 'Help setting it up', 'other' => 'Something else',
 ];
 $data['Interested in'] = $intentLabels[$data['Interested in']] ?? 'A demo';
